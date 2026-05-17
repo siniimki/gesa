@@ -1,0 +1,23 @@
+body{
+  font-family: sans-serif;
+  background-color: #568556;
+  color: white;
+}
+
+/*Зроби цей сайт красивим 😉*/
+header{
+    color:white;
+}
+nav{
+    padding: 20px;
+}
+h1 {
+    text-align:center;
+    margin: 0px;
+}
+p {
+    font-size: 20px;
+}
+a {
+    color:white;
+}
